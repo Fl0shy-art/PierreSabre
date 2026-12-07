@@ -36,6 +36,8 @@ public class HistoireTP4 {
 	}
 
 	private static void afficher(Humain humain, String texte) {
-		System.out.println("(" + humain.getNom() + ") - " + texte);
+		for (String ligne : texte.split("\\R")) {
+			System.out.println("(" + humain.getNom() + ") - " + ligne);
+		}
 	}
 }

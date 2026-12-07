@@ -1,7 +1,9 @@
 package histoire;
 
 import personnages.Commercant;
+import personnages.Humain;
 import personnages.Ronin;
+import personnages.Samourai;
 import personnages.Yakuza;
 
 public class HistoireTP5 {
@@ -20,5 +22,16 @@ public class HistoireTP5 {
 		marco.listerConnaissance();
 		roro.listerConnaissance();
 		yaku.listerConnaissance();
+
+		Samourai akimoto = new Samourai("Miyamoto", "Akimoto", "saké", 80);
+		akimoto.faireConnaissanceAvec(marco);
+		akimoto.listerConnaissance();
+		afficher(akimoto, akimoto.boire("thé"));
+	}
+
+	private static void afficher(Humain humain, String texte) {
+		for (String ligne : texte.split("\\R")) {
+			System.out.println("(" + humain.getNom() + ") - " + ligne);
+		}
 	}
 }

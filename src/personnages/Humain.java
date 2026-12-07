@@ -78,7 +78,9 @@ public class Humain {
 	}
 
 	protected void afficher(String texte) {
-		System.out.println("(" + nom + ") - " + parler(texte));
+		for (String ligne : texte.split("\\R")) {
+			System.out.println("(" + nom + ") - " + parler(ligne));
+		}
 	}
 
 	private void memoriser(Humain autreHumain) {

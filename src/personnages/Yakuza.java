@@ -22,6 +22,11 @@ public class Yakuza extends Humain {
 		return reputation;
 	}
 
+	@Override
+	public String direBonjour() {
+		return super.direBonjour() + System.lineSeparator() + "Mon clan est celui de " + clan + ".";
+	}
+
 	public void extorquer(Commercant victime) {
 		afficher("Tiens, tiens, ne serait-ce pas un faible marchand qui passe par là ?");
 		afficher(victime.getNom() + ", si tu tiens à la vie donne moi ta bourse !");
