@@ -1,0 +1,10 @@
+Travail restant (TP4)
+
+[x] Completer Humain et le scenario d'achat, de boisson et de bonjour.
+[x] Creer Commercant et tester extorsion et reception d'argent.
+[x] Creer Yakuza et tester l'extorsion d'un commercant.
+[x] Creer Ronin et tester le don de 10 % a un commercant.
+[x] Implementer les issues des duels : perte et victoire du yakuza, puis duel provoque par le ronin.
+[x] Tester les deux issues de duel dans HistoireTP4.
+[x] Ajouter et tester les accesseurs necessaires aux duels, dont l'honneur du ronin.
+[ ] Sauvegarder les etapes du travail sur GitHub comme demande dans le sujet.
