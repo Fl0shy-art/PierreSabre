@@ -83,7 +83,7 @@ public class Humain {
 		}
 	}
 
-	private void memoriser(Humain autreHumain) {
+	protected void memoriser(Humain autreHumain) {
 		if (nbConnaissance < memoire.length) {
 			memoire[nbConnaissance] = autreHumain;
 			nbConnaissance++;
